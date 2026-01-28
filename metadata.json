@@ -1,0 +1,7 @@
+{
+  "name": "Bruebird Creative Suite",
+  "description": "A professional social media content planner with AI-powered caption generation, Kanban workflow management, and analytics for team collaboration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
